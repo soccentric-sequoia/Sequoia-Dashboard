@@ -10,8 +10,11 @@
 IMAGE ?= sequoia-dashboard
 TAG ?= latest
 PORT ?= 3010
-CONTEXT ?= ..
-DOCKERFILE ?= $(CURDIR)/Dockerfile
+# Resolve paths from this Makefile's location so both invocation styles work:
+# `make -C docker build` and `make -f docker/Makefile build` from the repo root.
+DOCKER_DIR := $(abspath $(dir $(lastword $(MAKEFILE_LIST))))
+CONTEXT ?= $(DOCKER_DIR)/..
+DOCKERFILE ?= $(DOCKER_DIR)/Dockerfile
 
 .PHONY: build run stop logs shell clean
 
