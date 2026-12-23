@@ -58,3 +58,12 @@ from `contract-tests/`. The focused test files are `test_01_smoke.py`, `test_02_
 - [docs/AUDIT.md](docs/AUDIT.md) — independent verification audit of this repo.
 - [.claude/skills/dashboard-architecture/SKILL.md](.claude/skills/dashboard-architecture/SKILL.md) —
   architecture, frontend/backend communication, and UI conventions for coding agents.
+
+## License
+
+Dual licensed.
+
+- **AGPL-3.0-only:** free for personal use, education, research and prototyping. You can also ship it if you publish your source as the [AGPL](LICENSE) requires.
+- **Production license:** for products that keep their source closed, contact info@soccentric.com.
+
+Third-party code in this repository keeps its own license.
